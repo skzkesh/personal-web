@@ -41,84 +41,80 @@ const App = () => {
   };
 
   return (
-    <div className="min-h-screen bg-black text-white overflow-x-hidden"> {/* Added overflow-x-hidden */}
+    <div className="min-h-screen bg-[#e0e2db] text-[#5f7470] overflow-x-hidden"> {/* Added overflow-x-hidden */}
       {/* Nav Bar */}
-      <nav className="w-auto mx-auto px-6 py-2 fixed top-6 left-1/2 -translate-x-1/2 z-50 bg-gray-900/40 backdrop-blur-xl rounded-full shadow-[0_8px_32px_rgba(0,0,0,0.2)] hover:shadow-[0_8px_32px_rgba(116,242,153,0.15)] transition-all duration-500">
-        <ul className="flex gap-6 text-sm md:text-base font-medium">
+      <nav className="w-auto px-6 fixed top-6 right-6 z-50 hover:shadow-[0_8px_32px_rgba(116,242,153,0.15)] transition-all duration-500">
+        <ul className="flex gap-2 text-sm md:text-base font-medium">
           <li>
             <a 
               href="#about" 
               onClick={(e) => scrollToSection(e, 'about')}
-              className="text-white/80 hover:text-[#74f299] transition-all duration-300 px-4 py-2 rounded-full block relative group"
+              className="text-[#5f7470] hover:text-[#5f7470] transition-all duration-300 px-4 py-2 rounded-full block relative group"
             >
               About
-              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#74f299] transition-all duration-300 group-hover:w-full"></span>
+              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#5f7470]  transition-all duration-300 group-hover:w-full"></span>
             </a>
           </li>
           <li>
             <a 
               href="#project" 
               onClick={(e) => scrollToSection(e, 'project')}
-              className="text-white/80 hover:text-[#74f299] transition-all duration-300 px-4 py-2 rounded-full block relative group"
+              className="text-[#5f7470] hover:text-[#5f7470] transition-all duration-300 px-4 py-2 rounded-full block relative group"
             >
               Projects
-              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#74f299] transition-all duration-300 group-hover:w-full"></span>
+              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#5f7470] transition-all duration-300 group-hover:w-full"></span>
             </a>
           </li>
           <li>
             <a 
               href="#experience" 
               onClick={(e) => scrollToSection(e, 'experience')}
-              className="text-white/80 hover:text-[#74f299] transition-all duration-300 px-4 py-2 rounded-full block relative group"
+              className="text-[#5f7470] hover:text-[#5f7470] transition-all duration-300 px-4 py-2 rounded-full block relative group"
             >
               Experiences
-              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#74f299] transition-all duration-300 group-hover:w-full"></span>
+              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#5f7470] transition-all duration-300 group-hover:w-full"></span>
             </a>
           </li>
           <li>
             <a 
               href="#contact" 
               onClick={(e) => scrollToSection(e, 'contact')}
-              className="text-white/80 hover:text-[#74f299] transition-all duration-300 px-4 py-2 rounded-full block relative group"
+              className="text-[#5f7470] hover:text-[#5f7470] transition-all duration-300 px-4 py-2 rounded-full block relative group"
             >
               Contacts
-              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#74f299] transition-all duration-300 group-hover:w-full"></span>
+              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#5f7470] transition-all duration-300 group-hover:w-full"></span>
             </a>
           </li>
         </ul>
       </nav>
 
       {/* Landing Screen */}
-      <WavyBackground className="max-w-4xl mx-auto pb-40 flex flex-col items-center justify-center min-h-screen">
+      <div className="max-w-4xl mx-auto pb-40 flex flex-col items-center justify-center min-h-screen">
         <BlurFade delay={0.25} inView>
-          <p className="text-2xl md:text-4xl lg:text-7xl font-bold tracking-tighter text-white text-center mt-20">
+          <p className="text-2xl md:text-4xl lg:text-7xl font-bold tracking-tighter text-[#5f7470] text-center mt-20">
             Keshia Poedjiono
           </p>
         </BlurFade>
         <BlurFade delay={0.25 * 2} inView className="mt-3">
-          <span className="text-base md:text-lg font-normal text-pretty tracking-tighter text-white text-center">
+          <span className="text-base md:text-lg font-normal text-pretty tracking-tighter text-[#5f7470] text-center">
             Hello Everyone! Welcome to my website 👋
           </span>
         </BlurFade>
-      </WavyBackground>
+      </div>
       
       {/* About Section */}
-      <Section id="about" className="py-24 px-6">
+      <Section id="about" className="py-4 px-6">
         <div className="max-w-6xl mx-auto">
           <SectionTitle>About Me</SectionTitle>
-          <div className="grid md:grid-cols-5 gap-12 items-center my-14">
+          <div className="grid md:grid-cols-5 gap-10 items-center my-14">
             <div className="md:col-span-2 relative flex justify-center">
-              <div className="size-96 rounded-full flex items-center justify-center overflow-hidden relative">
+              <div className="size-80 rounded-full flex items-center justify-center overflow-hidden relative">
                 <img src={myPhoto} className="w-full h-full object-cover"/>
               </div>
             </div>
             <div className="md:col-span-3">
-              <p className="text-gray-300 text-base md:text-lg leading-relaxed mb-4">
-                Computer science student passionate about mobile development and machine learning. 
-                Currently building full-stack skills through projects and hackathons, while exploring various AI tools.
-              </p>
-              <p className="text-gray-500 leading-relaxed mb-8">
-                When I'm not coding, you'll find me painting, reading, and writing. These activities help me stay grounded and bring fresh perspectives to my work.
+              <p className="text-black text-base md:text-lg leading-relaxed mb-4">
+                I'm computer science student specializing in AI and DevOps. Currently, I'm working as a Data and AI Intern at Siemens Mobility where I train machine learning models and build CI/CD pipelines for real-world projects. I'm also actively expanding my skills in AI and DevOps domain through personal projects.
               </p>
               <ButtonColorful 
                 label="Download CV"
@@ -131,7 +127,7 @@ const App = () => {
       </Section>
 
       {/* Skills Section */}
-      <Section id="skill" className="py-24 px-6">
+      <Section id="skill" className="py-4 px-6">
         <div className="max-w-6xl mx-auto">
           <SectionTitle>My Skills</SectionTitle>
           <div className="grid sm:grid-cols-4 gap-6 my-14">
@@ -164,7 +160,7 @@ const App = () => {
       </Section>
 
       {/* Education Section */}
-      <Section id="education" className="py-24 px-6">
+      <Section id="education" className="py-4 px-6">
         <div className="max-w-4xl mx-auto">
           <SectionTitle>Education</SectionTitle>
           <div className="gap-6 my-14">
@@ -179,7 +175,7 @@ const App = () => {
       </Section>
 
       {/* Projects */}
-      <Section id="project" className="py-24 px-6">
+      <Section id="project" className="py-4 px-6">
         <div className="max-w-6xl mx-auto">
           <SectionTitle>Projects</SectionTitle>
           <div className="grid sm:grid-cols-2 gap-6 my-14">
@@ -212,7 +208,7 @@ const App = () => {
       </Section>
 
       {/* Experience */}
-      <Section id="experience" className="py-24 px-6">
+      <Section id="experience" className="py-4 px-6">
         <div className="max-w-4xl mx-auto">
           <SectionTitle>Experience</SectionTitle>
           <div className="gap-6 my-14">
@@ -246,7 +242,7 @@ const App = () => {
       </Section>
 
       {/* Activities */}
-      <Section id="activities" className="py-24 px-6">
+      <Section id="activities" className="py-4 px-6">
         <div className="max-w-6xl mx-auto">
           <SectionTitle>Activities</SectionTitle>
           <div className="grid sm:grid-cols-2 gap-6 my-14">
@@ -270,7 +266,7 @@ const App = () => {
 
       {/* Contact */}
       <Section id="contact" className="px-6">
-        <WavyBackground className="mx-auto">
+        <div className="mx-auto">
           <SectionTitle>Contacts</SectionTitle>
           <p className="mt-10">Thank you for visiting! Feel free to reach me out through my contacts below. </p>
           <div className="flex flex-row gap-10 justify-center my-10">
@@ -289,7 +285,7 @@ const App = () => {
             <p>Have a nice day </p>
             <SunMoon size={24} />
           </div>
-        </WavyBackground>
+        </div>
       </Section>
     </div>
   );
