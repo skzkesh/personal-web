@@ -52,7 +52,7 @@ const App = () => {
               className="text-[#5f7470] hover:text-[#5f7470] transition-all duration-300 px-4 py-2 rounded-full block relative group"
             >
               About
-              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#5f7470]  transition-all duration-300 group-hover:w-full"></span>
+              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#718355]  transition-all duration-300 group-hover:w-full"></span>
             </a>
           </li>
           <li>
@@ -91,7 +91,7 @@ const App = () => {
       {/* Landing Screen */}
       <div className="max-w-4xl mx-auto pb-40 flex flex-col items-center justify-center min-h-screen">
         <BlurFade delay={0.25} inView>
-          <p className="text-2xl md:text-4xl lg:text-7xl font-bold tracking-tighter text-[#5f7470] text-center mt-20">
+          <p className="text-4xl md:text-5xl lg:text-7xl font-bold tracking-tighter text-[#5f7470] text-center mt-20">
             Keshia Poedjiono
           </p>
         </BlurFade>
@@ -126,49 +126,30 @@ const App = () => {
         </div>
       </Section>
 
-      {/* Skills Section */}
-      <Section id="skill" className="py-4 px-6">
-        <div className="max-w-6xl mx-auto">
-          <SectionTitle>My Skills</SectionTitle>
-          <div className="grid sm:grid-cols-4 gap-6 my-14">
-            <SkillBox index={0}
-              iconName="Code2"
-              title="Frontend"
-              skills={["React", "React Native", "Vue.js", "Next.js"]}
-              backgroundColor="bg-[#1fe3b5]"
-            />
-            <SkillBox index={1}
-              iconName="Database"
-              title="Backend"
-              skills={["Node.js", "Python", "PHP", "PostgreSQL", "REST APIs"]}
-              backgroundColor="bg-[#12c9e5]"
-            />
-            <SkillBox index={2}
-              iconName="Palette"
-              title="Design"
-              skills={["Figma", "UI/UX"]}
-              backgroundColor="bg-pink-500"
-            />
-            <SkillBox index={3}
-              iconName="Globe"
-              title="DevOps"
-              skills={["Git", "CI/CD"]}
-              backgroundColor="bg-[#14b8a6]"
-            />
-          </div>
-        </div>
-      </Section>
-
       {/* Education Section */}
       <Section id="education" className="py-4 px-6">
         <div className="max-w-4xl mx-auto">
           <SectionTitle>Education</SectionTitle>
           <div className="gap-6 my-14">
-            <TimelineItem index={0} title="City University of Hong Kong" subtitle="B.Sc. in Computer Science (2023–2027)" location="Hong Kong">
-              <p>Relevant coursework: Data Structures, Design and Analysis of Algorithms, Object-Oriented Programming, Python Programming, Managing Software Projects, Artificial Intelligence</p>
+            <TimelineItem index={0} title="City University of Hong Kong" subtitle="B.Sc. in Computer Science (2023–2027) - AI Stream" location="Hong Kong">
+              <p>Relevant coursework: </p>
+              <ul>
+                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Artificial Intelligence</li>
+                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Machine Learning</li>
+                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Computer Vision and Image Processing</li>
+                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Data Structures & Algorithms</li>
+                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Object-Oriented Programming</li>
+                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Managing Software Projects</li>
+              </ul>
             </TimelineItem>
             <TimelineItem index={1} title="Dalhousie University" subtitle="Exchange Study (2025)" location="Canada" isLast>
-              <p>Relevant coursework: Database Systems, Introduction to Software Engineering, Software Development</p>
+              <p>Relevant coursework:</p>
+              <ul>
+                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Data Structures and Algorithms</li>
+                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Software Engineering</li>
+                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Database Systems</li>    
+                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Software Development</li>
+              </ul>
             </TimelineItem>
           </div>
         </div>
@@ -216,50 +197,27 @@ const App = () => {
               subtitle="ActiviKid Limited"
               date="Feb 2026 – Present" location="Hong Kong">
               <ul className="space-y-2 list-none">
-                <li className="flex gap-2"><span className="text-emerald-400 mt-0.5">▸</span>Architecting and building a gamification reward system using Vue.js with TypeScript, contributing to the full development cycle including Figma prototyping, frontend implementation, and backend integration.</li>
-                <li className="flex gap-2"><span className="text-emerald-400 mt-0.5">▸</span>Integrated 10+ RESTful API endpoints with a PHP backend and MySQL database, optimizing data management and system efficiency.</li>
+                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Architecting and building a gamification reward system using Vue.js with TypeScript, contributing to the full development cycle including Figma prototyping, frontend implementation, and backend integration.</li>
+                <li className="flex gap-2"><span className="text-e[#e0e2db] mt-0.5">▸</span>Integrated 10+ RESTful API endpoints with a PHP backend and MySQL database, optimizing data management and system efficiency.</li>
               </ul>
             </TimelineItem>
             <TimelineItem index={1} title="Data Engineer Intern"
               subtitle="Hong Kong Centre for Cerebro-Cardiovascular Health Engineering"
               date="Jul 2025 – Aug 2025" location="Hong Kong">
               <ul className="space-y-2 list-none">
-                <li className="flex gap-2"><span className="text-emerald-400 mt-0.5">▸</span>Developed a CNN regression model for device angle prediction using ResNet-18 transfer learning with Python and PyTorch</li>
-                <li className="flex gap-2"><span className="text-emerald-400 mt-0.5">▸</span>Improved model accuracy through data augmentation strategies and hyperparameter optimization</li>
-                <li className="flex gap-2"><span className="text-emerald-400 mt-0.5">▸</span>Designed a binary image classification model for medical imaging with ResNet-18</li>
+                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Developed a CNN regression model for device angle prediction using ResNet-18 transfer learning with Python and PyTorch</li>
+                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Improved model accuracy through data augmentation strategies and hyperparameter optimization</li>
+                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Designed a binary image classification model for medical imaging with ResNet-18</li>
               </ul>
             </TimelineItem>
             <TimelineItem index={2} title="Education Technology Intern"
               subtitle="SENtoR Network Limited"
               date="Jun 2024 – Aug 2024" location="Hong Kong" isLast>
               <ul className="space-y-2 list-none">
-                <li className="flex gap-2"><span className="text-emerald-400 mt-0.5">▸</span>Built an interactive English pronunciation training game utilizing Unity and C#, incorporating real-time speech recognition</li>
-                <li className="flex gap-2"><span className="text-emerald-400 mt-0.5">▸</span>Integrated open-source speech-to-text Hugging Face API and core gameplay mechanics including timer systems, score tracking, and object movement</li>
+                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Built an interactive English pronunciation training game utilizing Unity and C#, incorporating real-time speech recognition</li>
+                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Integrated open-source speech-to-text Hugging Face API and core gameplay mechanics including timer systems, score tracking, and object movement</li>
               </ul>
           </TimelineItem>
-          </div>
-        </div>
-      </Section>
-
-      {/* Activities */}
-      <Section id="activities" className="py-4 px-6">
-        <div className="max-w-6xl mx-auto">
-          <SectionTitle>Activities</SectionTitle>
-          <div className="grid sm:grid-cols-2 gap-6 my-14">
-            <ActivityCard index={0}
-              title="AI Creative Challenge 2025 by IBM Consulting"
-              badge="Top 10 Finalist"
-              badgeColor="text-emerald-300"
-              skills={['Public Speaking', 'Research', 'AI']}
-              description="Developed and presented an innovative AI-driven solution to improve Formula 1 watching experience."
-              accentFrom="from-pink-300" accentTo="to-pink-500" />
-            <ActivityCard index={1}
-              title="Cathay Hackathon 2025"
-              badge="Top 10% of 1500+ participants"
-              badgeColor="text-emerald-300"
-              skills={['Public Speaking', 'Frontend Dev', 'React Native']}
-              description="Developed 'ReelRoutes' to transform the in-flight entertainment experience, empowering unique and exciting travel discovery, seamlessly integrated with the Cathay app."
-              accentFrom="from-pink-300" accentTo="to-pink-500" />
           </div>
         </div>
       </Section>
