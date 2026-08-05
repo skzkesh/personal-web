@@ -22,6 +22,7 @@ import glascImage from "./assets/glasc.png";
 import quickcashImage from "./assets/quickcash.jpg";
 import interiordesignImage from "./assets/interior-design-web.jpg";
 import black from "./assets/black.jpeg";
+import neckMRI from "./assets/neck_mri.jpg";
 
 const App = () => {
   // Smooth scroll function
@@ -106,14 +107,14 @@ const App = () => {
       <Section id="about" className="py-4 px-6">
         <div className="max-w-6xl mx-auto">
           <SectionTitle>About Me</SectionTitle>
-          <div className="grid md:grid-cols-5 gap-10 items-center my-14">
+          <div className="grid md:grid-cols-5 gap-4 items-center my-14">
             <div className="md:col-span-2 relative flex justify-center">
               <div className="size-80 rounded-full flex items-center justify-center overflow-hidden relative">
                 <img src={myPhoto} className="w-full h-full object-cover"/>
               </div>
             </div>
             <div className="md:col-span-3">
-              <p className="text-black text-base md:text-lg leading-relaxed mb-4">
+              <p className="text-black text-base md:text-lg leading-relaxed mb-16">
                 I'm computer science student specializing in AI and DevOps. Currently, I'm working as a Data and AI Intern at Siemens Mobility where I train machine learning models and build CI/CD pipelines for real-world projects. I'm also actively expanding my skills in AI and DevOps domain through personal projects.
               </p>
               <ButtonColorful 
@@ -145,7 +146,6 @@ const App = () => {
             <TimelineItem index={1} title="Dalhousie University" subtitle="Exchange Study (2025)" location="Canada" isLast>
               <p>Relevant coursework:</p>
               <ul>
-                <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Data Structures and Algorithms</li>
                 <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Software Engineering</li>
                 <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Database Systems</li>    
                 <li className="flex gap-2"><span className="text-[#e0e2db] mt-0.5">▸</span>Software Development</li>
@@ -163,25 +163,21 @@ const App = () => {
             <ProjectCard index={0} title="AI-Powered Skincare Analysis App"
               skills={['React Native', 'TypeScript', 'PostgreSQL', 'Node.js']}
               description="A platform to manage skincare routines, capture and discover products, and receive personalized insights on product compatibility based on unique skin profiles."
-              gradient="bg-gradient-to-br from-emerald-700 to-teal-900"
               image={glascImage}
               url="https://github.com/chritzadz/glasc_mobile.git" />
             <ProjectCard index={1} title="Quick Cash – Job Search App"
               skills={['Java', 'Firebase', 'Agile', 'CI/CD', 'JUnit']}
               description="A platform that connects people with temporary job opportunities nearby. Features include job posting, applications, filtering, and secure payment integration."
-              gradient="bg-gradient-to-br from-amber-700 to-orange-900"
               image={quickcashImage}
               url="https://github.com/skzkesh/JobBoardApp.git" />
             <ProjectCard index={2} title="Binary Classification of Medical Images"
               skills={['Python', 'PyTorch', 'Scikit-learn']}
               description="Uses ResNet-18 to classify ultrasound images according to the presence of a specific medical feature with high accuracy."
-              gradient="bg-gradient-to-br from-violet-700 to-indigo-900"
-              image={black}
+              image={neckMRI}
               url="https://github.com/skzkesh/binary-classification-of-medical-images.git" />
             <ProjectCard index={3} title="Interior Design Business Website"
               skills={['HTML', 'CSS', 'JavaScript']}
               description="A responsive information website for an interior design business, showcasing their portfolio, services, and contact information."
-              gradient="bg-gradient-to-br from-rose-700 to-pink-900"
               image={interiordesignImage}
               url="https://github.com/skzkesh/interior-design-website.git" />
           </div>
